@@ -56,12 +56,40 @@
 
   // "Watch the trailer" scrolls to the video and starts it.
   var video = document.querySelector('#trailer video');
+  var quiet = function (p) { if (p && p.catch) p.catch(function () { /* the visitor's browser said no */ }); };
   document.querySelectorAll('a[href="#trailer"]').forEach(function (a) {
-    a.addEventListener('click', function () {
-      if (!video) return;
-      var p = video.play();
-      if (p && p.catch) p.catch(function () { /* the visitor's browser said no */ });
-    });
+    a.addEventListener('click', function () { if (video) quiet(video.play()); });
+  });
+
+  // The phone in the hero: a silent loop of the game, only where the phone is shown (wide screens), only while
+  // it is on screen and the trailer is not playing; a still frame for visitors who ask for less motion.
+  var phone = document.querySelector('.phone video');
+  if (phone) {
+    var wide = window.matchMedia('(min-width: 761px)');
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var seen = true;
+    var run = function () {
+      if (!wide.matches) { phone.pause(); return; }
+      if (!phone.poster) phone.poster = phone.getAttribute('data-poster');
+      if (still.matches) return;
+      if (!phone.getAttribute('src')) phone.src = phone.getAttribute('data-src');
+      if (seen && (!video || video.paused)) quiet(phone.play()); else phone.pause();
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { seen = entries[0].isIntersecting; run(); }).observe(phone);
+    }
+    if (wide.addEventListener) wide.addEventListener('change', run);
+    if (video) { video.addEventListener('play', run); video.addEventListener('pause', run); }
+    run();
+  }
+
+  // The contact address is put together here, so that address harvesters reading the HTML do not see it.
+  document.querySelectorAll('a[data-m]').forEach(function (a) {
+    try {
+      var addr = atob(a.getAttribute('data-m'));
+      a.href = 'mailto:' + addr + '?subject=Zombreak';
+      if (a.hasAttribute('data-show')) a.textContent = addr;
+    } catch (e) { /* keep the fallback link */ }
   });
 
   // Screenshot viewer.
