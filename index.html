@@ -1,128 +1,71 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IMD Corp — mobile games</title>
-<meta name="description" content="IMD Corp makes mobile games. Zombie Outbreak: Horde — lead a zombie horde, infect whole cities and bring down the army's generals.">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<meta property="og:title" content="Zombie Outbreak: Horde — IMD Corp">
-<meta property="og:description" content="Lead a zombie horde, infect whole cities and bring down the army's generals.">
-<meta property="og:image" content="https://ivanikhinm.github.io/img/banner.jpg">
-<style>
-  :root {
-    --bg: #0d0f0e;
-    --panel: #161a18;
-    --line: #26302b;
-    --text: #e8ece9;
-    --muted: #9aa69f;
-    --toxic: #8fe33a;
-    --toxic-ink: #0d1408;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  }
-  a { color: var(--toxic); }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
-  header.top { border-bottom: 1px solid var(--line); }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
-  .brand { font-weight: 800; letter-spacing: .06em; text-transform: uppercase; font-size: 15px; }
-  .brand span { color: var(--muted); font-weight: 500; letter-spacing: 0; text-transform: none; margin-left: 8px; }
-  .hero { margin: 32px 0 0; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
-  .hero img { display: block; width: 100%; height: auto; }
-  .game { display: grid; grid-template-columns: 112px 1fr; gap: 20px; align-items: center; margin: 28px 0 8px; }
-  .game img.icon { width: 112px; height: 112px; border-radius: 24px; display: block; }
-  h1 { margin: 0 0 6px; font-size: clamp(26px, 5vw, 38px); line-height: 1.15; }
-  .tag { margin: 0; color: var(--muted); }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 0; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px;
-    border-radius: 10px; font-weight: 700; text-decoration: none;
-  }
-  .btn.primary { background: var(--toxic); color: var(--toxic-ink); }
-  .btn.ghost { border: 1px solid var(--line); color: var(--text); }
-  .btn svg { width: 20px; height: 20px; }
-  section { margin: 40px 0; }
-  h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; font-weight: 700; }
-  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
-  .card h3 { margin: 0 0 8px; font-size: 17px; }
-  .card p { margin: 0; color: var(--muted); }
-  .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-  .shots img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line); }
-  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding: 20px 16px 28px; }
-  footer a { color: var(--muted); }
-  @media (max-width: 640px) {
-    .game { grid-template-columns: 80px 1fr; gap: 14px; }
-    .game img.icon { width: 80px; height: 80px; border-radius: 18px; }
-    .about { grid-template-columns: 1fr; }
-    .shots { grid-template-columns: repeat(2, 1fr); }
-    .actions .btn { flex: 1 1 100%; justify-content: center; }
-  }
-</style>
+<title>Zombreak — zombie horde game for Android</title>
+<meta name="description" content="Lead a zombie horde, infect whole cities and bring down the army’s generals.">
+<link rel="canonical" href="https://ivanikhinm.github.io/">
+<link rel="alternate" hreflang="en" href="https://ivanikhinm.github.io/">
+<link rel="alternate" hreflang="ru" href="https://ivanikhinm.github.io/ru/">
+<link rel="alternate" hreflang="de" href="https://ivanikhinm.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://ivanikhinm.github.io/es/">
+<link rel="alternate" hreflang="fr" href="https://ivanikhinm.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://ivanikhinm.github.io/it/">
+<link rel="alternate" hreflang="pt" href="https://ivanikhinm.github.io/pt/">
+<link rel="alternate" hreflang="tr" href="https://ivanikhinm.github.io/tr/">
+<link rel="alternate" hreflang="id" href="https://ivanikhinm.github.io/id/">
+<link rel="alternate" hreflang="ja" href="https://ivanikhinm.github.io/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://ivanikhinm.github.io/zh/">
+<link rel="alternate" hreflang="hi" href="https://ivanikhinm.github.io/hi/">
+<link rel="alternate" hreflang="ar" href="https://ivanikhinm.github.io/ar/">
+<link rel="alternate" hreflang="x-default" href="https://ivanikhinm.github.io/">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0f0f10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zombreak">
+<meta property="og:title" content="Zombreak — zombie horde game for Android">
+<meta property="og:description" content="Lead a zombie horde, infect whole cities and bring down the army’s generals.">
+<meta property="og:url" content="https://ivanikhinm.github.io/">
+<meta property="og:image" content="https://ivanikhinm.github.io/media/en/banner.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css?v=88540d9f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Zombreak","url":"https://ivanikhinm.github.io/","description":"Lead a zombie horde, infect whole cities and bring down the army’s generals.","inLanguage":"en","image":"https://ivanikhinm.github.io/media/en/banner.jpg","genre":"Action","gamePlatform":"Android","operatingSystem":"Android","applicationCategory":"Game","author":{"@type":"Organization","name":"IMD Corp","url":"https://ivanikhinm.github.io/"},"trailer":{"@type":"VideoObject","name":"Zombreak trailer","description":"Lead a zombie horde, infect whole cities and bring down the army’s generals.","thumbnailUrl":"https://ivanikhinm.github.io/media/en/poster.jpg","contentUrl":"https://ivanikhinm.github.io/media/en/trailer.mp4","uploadDate":"2026-12-11"}}</script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <div class="brand">IMD Corp<span>mobile games</span></div>
-  </div>
-</header>
-
+<header class="top"><div class="wrap"><a class="brand" href="./"><img src="img/icon-64.png" width="32" height="32" alt="">Zombreak</a><details class="lang"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="vh">Language: </span>English</summary><ul><li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li><li><a href="ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="pt/" hreflang="pt" lang="pt-BR" data-lang="pt">Português</a></li><li><a href="tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="zh/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh">简体中文</a></li><li><a href="hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li><li><a href="ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details></div></header>
+<div class="suggest" hidden><div class="wrap"><span></span><a href="./"></a><button type="button">×</button></div></div>
 <main class="wrap">
-  <div class="hero"><img src="img/banner.jpg" width="1024" height="500" alt="Zombie Outbreak: Horde — a zombie horde floods a city street"></div>
-
-  <div class="game">
-    <img class="icon" src="img/icon.png" width="256" height="256" alt="Zombie Outbreak: Horde icon">
-    <div>
-      <h1>Zombie Outbreak: Horde</h1>
-      <p class="tag">Lead a zombie horde, infect whole cities and bring down the army's generals.</p>
-    </div>
-  </div>
-
-  <div class="actions">
-    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.vspyshka.zombiehorde">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.2.4-.8 0-1L4.9 2c-.4-.2-.9.1-.9.6z"/></svg>
-      Google Play
-    </a>
-    <a class="btn ghost" href="https://sites.google.com/view/zombie-outbreak-horde-privacy">Privacy policy</a>
-  </div>
-
-  <section>
-    <h2>About the game</h2>
-    <div class="about">
-      <div class="card">
-        <h3>Something has escaped from the Vector lab</h3>
-        <p>Everyone you touch joins your horde. Grow from a handful of infected into an army of hundreds and take the island city by city — from Seversk to the Metropolis.</p>
-      </div>
-      <div class="card">
-        <h3>Что-то вырвалось из лаборатории «Вектор»</h3>
-        <p>Каждый, кого ты коснёшься, встаёт в орду. Начни с горстки заражённых, вырасти армию из сотен зомби и захвати остров город за городом — от Северска до Мегаполиса.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Screenshots</h2>
-    <div class="shots">
-      <img src="img/01_horde.jpg" width="540" height="960" loading="lazy" alt="The horde overrunning a street">
-      <img src="img/02_boss.jpg" width="540" height="960" loading="lazy" alt="A boss fight">
-      <img src="img/04_village.jpg" width="540" height="960" loading="lazy" alt="Infecting a village">
-      <img src="img/07_world.jpg" width="540" height="960" loading="lazy" alt="The island map">
-    </div>
-  </section>
+<div class="hero"><picture><source srcset="media/en/banner.avif" type="image/avif"><img src="media/en/banner.jpg" width="1024" height="500" alt="Zombreak — Lead the horde. Take the island."></picture></div>
+<div class="intro">
+<img class="icon" src="img/icon-256.png" width="128" height="128" alt="">
+<div><h1>Zombreak</h1><p class="tag">Lead a zombie horde, infect whole cities and bring down the army’s generals.</p><p class="meta">Android · Free to play</p></div>
+</div>
+<div class="actions"><a class="btn primary" href="#trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 7.8 16.2 12 10 16.2z"/></svg>Watch the trailer</a><span class="btn soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.2.4-.8 0-1L4.9 2c-.4-.2-.9.1-.9.6z"/></svg>Coming soon to Google Play</span></div>
+<section id="trailer"><h2>Trailer</h2>
+<div class="video"><video controls preload="none" playsinline width="1280" height="720" poster="media/en/poster.jpg" aria-label="Zombreak trailer"><source src="media/en/trailer.mp4" type="video/mp4"></video></div>
+</section>
+<section id="about"><h2>About the game</h2>
+<div class="lead"><p class="hook">Something has escaped from the Vector lab. It’s you.</p><p>Subject-0 is loose, and everyone you touch joins your horde. Start with a handful of infected and grow an army of hundreds that floods the streets, smashes through glass and walls and swallows squads of soldiers whole.</p></div>
+<div class="features"><div class="card"><h3>THE OUTBREAK SPREADS</h3><ul><li>Infect the island district by district, from Seversk to the Metropolis</li><li>Six cities, each a chapter of the story: breaking news, army radio intercepts and Professor Lebedev’s lab logs</li><li>Metro stations, airports, ports, villages and fortified military bases</li></ul></div><div class="card"><h3>THE ARMY FIGHTS BACK</h3><ul><li>Squads, snipers, flamethrowers, tanks and helicopters</li><li>Airstrikes and artillery: keep the horde out of the red zones</li><li>Unique bosses: the Juggernaut with his flamethrower, the Chemist whose antidote turns zombies human again, the Sniper Colonel, the Tank General in a battle mech, the Admiral holding the ferry’s gangway and more</li></ul></div><div class="card"><h3>A MISSION IN EVERY DISTRICT</h3><ul><li>Stop the evacuation trains, intercept convoys, wreck the planes before takeoff</li><li>Capture and hold points, survive the encirclement, storm the base</li><li>Rival hordes and the army’s draft squads compete with you for every person on the street</li></ul></div><div class="card"><h3>MUTATE</h3><ul><li>Mutations: acid, armor, reach, contagion and more</li><li>Zombie classes: Brutes, Screamers, Bloaters and Spitters</li><li>Strains that change the look and the power of the whole horde</li><li>A new ability to choose every time the horde levels up</li></ul></div><div class="card"><h3>AND MORE</h3><ul><li>Daily quests and login gifts</li><li>Endless mode for record runs</li><li>Hundreds of zombies on screen at once</li></ul></div></div>
+<p class="note">Zombreak is free to play. It contains ads and optional in-app purchases.</p>
+</section>
+<section id="screenshots"><h2>Screenshots</h2>
+<div class="shots"><a href="media/en/shot-1.jpg"><picture><source srcset="media/en/shot-1.avif" type="image/avif"><img src="media/en/shot-1.jpg" width="720" height="1280" loading="lazy" alt="LEAD THE HORDE — Everyone you touch is yours"></picture></a><a href="media/en/shot-2.jpg"><picture><source srcset="media/en/shot-2.avif" type="image/avif"><img src="media/en/shot-2.jpg" width="720" height="1280" loading="lazy" alt="RUSH AND FORMATION — Surge ahead or scatter from the bombs"></picture></a><a href="media/en/shot-3.jpg"><picture><source srcset="media/en/shot-3.avif" type="image/avif"><img src="media/en/shot-3.jpg" width="720" height="1280" loading="lazy" alt="TOPPLE THE GENERALS — Bosses, their guards, their mortars"></picture></a><a href="media/en/shot-4.jpg"><picture><source srcset="media/en/shot-4.avif" type="image/avif"><img src="media/en/shot-4.jpg" width="720" height="1280" loading="lazy" alt="THE ISLAND IS QUARANTINED — Not one creature leaves its shores"></picture></a><a href="media/en/shot-5.jpg"><picture><source srcset="media/en/shot-5.avif" type="image/avif"><img src="media/en/shot-5.jpg" width="720" height="1280" loading="lazy" alt="INFECT CITIES AND VILLAGES — Metro, airport, port, military bases"></picture></a><a href="media/en/shot-6.jpg"><picture><source srcset="media/en/shot-6.avif" type="image/avif"><img src="media/en/shot-6.jpg" width="720" height="1280" loading="lazy" alt="MUTATE — Acid, armour, reach, contagion"></picture></a><a href="media/en/shot-7.jpg"><picture><source srcset="media/en/shot-7.avif" type="image/avif"><img src="media/en/shot-7.jpg" width="720" height="1280" loading="lazy" alt="BUILD YOUR ZOMBIE CLASSES — Brutes, screamers, bloaters, spitters"></picture></a><a href="media/en/shot-8.jpg"><picture><source srcset="media/en/shot-8.avif" type="image/avif"><img src="media/en/shot-8.jpg" width="720" height="1280" loading="lazy" alt="TAKE THE ISLAND — 12 chapters, 123 levels and a story"></picture></a></div>
+</section>
+<section class="cta-end">
+<img class="logo" src="img/logo.png" width="675" height="245" alt="Zombreak" loading="lazy">
+<p class="tagline">Lead the horde. Take the island.</p>
+<div class="actions"><a class="btn primary" href="#trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 7.8 16.2 12 10 16.2z"/></svg>Watch the trailer</a><span class="btn soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.2.4-.8 0-1L4.9 2c-.4-.2-.9.1-.9.6z"/></svg>Coming soon to Google Play</span></div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 IMD Corp</span>
-    <span><a href="https://sites.google.com/view/zombie-outbreak-horde-privacy">Privacy policy</a> · <a href="app-ads.txt">app-ads.txt</a></span>
-  </div>
-</footer>
+<footer><div class="wrap"><span>© 2026 IMD Corp</span><nav><a href="https://sites.google.com/view/zombie-outbreak-horde-privacy">Privacy policy</a><a href="press/">Press kit</a></nav></div></footer>
+<dialog class="viewer" aria-label="Screenshots"><div class="frame"><img alt=""></div><button class="x" type="button" aria-label="Close">×</button><button class="prev" type="button" aria-label="Previous"><span>‹</span></button><button class="next" type="button" aria-label="Next"><span>›</span></button></dialog>
+<script type="application/json" id="zb-langs">{"en":{"href":"./","suggest":"This page is also in English","go":"Open","close":"Close"},"ru":{"href":"ru/","suggest":"Эта страница есть на русском","go":"Открыть","close":"Закрыть"},"de":{"href":"de/","suggest":"Diese Seite gibt es auch auf Deutsch","go":"Öffnen","close":"Schließen"},"es":{"href":"es/","suggest":"Esta página también está en español","go":"Abrir","close":"Cerrar"},"fr":{"href":"fr/","suggest":"Cette page existe aussi en français","go":"Ouvrir","close":"Fermer"},"it":{"href":"it/","suggest":"Questa pagina è disponibile anche in italiano","go":"Apri","close":"Chiudi"},"pt":{"href":"pt/","suggest":"Esta página também está em português","go":"Abrir","close":"Fechar"},"tr":{"href":"tr/","suggest":"Bu sayfanın Türkçesi de var","go":"Aç","close":"Kapat"},"id":{"href":"id/","suggest":"Halaman ini juga tersedia dalam bahasa Indonesia","go":"Buka","close":"Tutup"},"ja":{"href":"ja/","suggest":"このページは日本語でもご覧いただけます","go":"開く","close":"閉じる"},"zh":{"href":"zh/","suggest":"本页面有简体中文版","go":"打开","close":"关闭"},"hi":{"href":"hi/","suggest":"यह पेज हिन्दी में भी है","go":"खोलो","close":"बंद करें"},"ar":{"href":"ar/","suggest":"هذه الصفحة متوفرة بالعربية أيضًا","go":"فتح","close":"إغلاق"}}</script>
+<script src="assets/site.js?v=1f880c04" defer></script>
 </body>
 </html>
